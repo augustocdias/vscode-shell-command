@@ -59,7 +59,7 @@
     "@types/vscode": "1.37.0",
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@typescript-eslint/parser": "8.74.0",
-    "eslint": "8.57.0",
+    "eslint": "10.16.0",
     "typescript": "5.4.3",
     "vitest": "5.0.5"
   }
